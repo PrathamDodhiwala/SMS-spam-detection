@@ -37,8 +37,8 @@ sms-spam-detector/
 ### 1️⃣ Clone the repository
 
 ```
-git clone https://github.com/your-username/sms-spam-detector.git
-cd sms-spam-detector
+git clone https://github.com/PrathamDodhiwala/SMS-spam-detection.git
+cd SMS-spam-detection
 ```
 
 
@@ -58,7 +58,7 @@ pip install pandas scikit-learn streamlit
 ### 3️⃣ Run the application
 
 ```
-streamlit run app.py
+streamlit run sms_spam_app.py
 ```
 
 
